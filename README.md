@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pydantic_xml للغة APL
 
 مكتبة pydantic_xml للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pydantic_xml`.
